@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎色传媒有限公司_品牌整合营销服务_全案广告与内容制作</title>
+<meta name="description" content="虎色传媒有限公司专注品牌整合营销、短视频内容制作与全案广告投放，提供策划创意、影像拍摄、社媒运营与数据复盘一体化服务。">
+<meta name="keywords" content="虎色传媒有限公司,整合营销,广告制作,短视频拍摄,品牌策划,内容营销">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#0f5c63;
+  --primary-dark:#0a3f44;
+  --accent:#e2713d;
+  --accent-soft:#f7d9c4;
+  --ink:#152326;
+  --ink-soft:#4a5c60;
+  --line:#dde6e6;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,99,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--primary));
+  display:inline-block;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.6rem;margin:0;padding:0;}
+.main-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--primary);border-bottom-color:var(--primary);outline:none;}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 6vw;display:none;
+  }
+  .main-nav.open{display:block;box-shadow:0 12px 24px rgba(15,92,99,.12);}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+}
+
+/* 首屏 */
+.hero{
+  padding:4.5rem 0 3.5rem;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(226,113,61,.16),transparent 46%),
+    radial-gradient(circle at 6% 88%,rgba(15,92,99,.18),transparent 50%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--primary);background:rgba(15,92,99,.09);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:-.5px;}
+h1 em{font-style:normal;color:var(--primary);}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(15,92,99,.25);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,92,99,.3);}
+.btn-ghost{background:#fff;color:var(--primary);border-color:var(--primary);}
+.btn-ghost:hover{background:rgba(15,92,99,.07);}
+.hero-media{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;
+  aspect-ratio:4/3;background:#dfe9e9;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--primary);}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero{padding:2.8rem 0 2.4rem;}
+}
+
+/* 通用区块 */
+section{padding:3.6rem 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.97rem;}
+.tag-label{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);
+  letter-spacing:1.5px;margin-bottom:.4rem;
+}
+
+/* 服务卡片 */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.service-card{
+  background:var(--card);border-radius:var(--radius);padding:1.6rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.service-card:hover,.service-card:focus-within{transform:translateY(-6px);box-shadow:0 18px 34px rgba(15,92,99,.16);border-color:rgba(15,92,99,.35);}
+.service-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(15,92,99,.14),rgba(226,113,61,.16));
+  font-size:1.3rem;margin-bottom:.9rem;
+}
+.service-card h3{font-size:1.1rem;margin:0 0 .5rem;}
+.service-card p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;flex:1;}
+.card-actions{display:flex;align-items:center;gap:.7rem;font-size:.85rem;}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:rgba(226,113,61,.12);border-color:var(--accent);color:var(--accent);}
+.save-btn{
+  background:none;border:none;color:var(--ink-soft);font-weight:600;font-size:.85rem;padding:.3rem .2rem;
+  transition:color .2s;
+}
+.save-btn.saved{color:var(--primary);}
+.save-btn.saved::before{content:"★ ";}
+.save-btn::before{content:"☆ ";}
+
+/* 案例筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary);}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.cases-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.case-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.case-card:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(15,92,99,.16);}
+.case-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe9e9;}
+.case-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.case-card:hover .thumb img{transform:scale(1.06);}
+.case-body{padding:1.15rem 1.2rem 1.3rem;}
+.case-body .cat{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:1px;}
+.case-body h3{font-size:1.02rem;margin:.35rem 0 .5rem;}
+.case-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.case-card.hidden{display:none;}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0;display:none;}
+.empty-tip.show{display:block;}
+
+/* 团队 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.about-text p{color:var(--ink-soft);font-size:.96rem;}
+.about-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem;}
+.about-list li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink);align-items:flex-start;}
+.about-list li::before{content:"◆";color:var(--accent);font-size:.7rem;margin-top:.55rem;}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;aspect-ratio:1/1;}
+.about-media img{width:100%;height:100%;object-fit:cover;}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:1.8rem;}}
+
+/* 数据条 */
+.metrics{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.5rem;text-align:center;
+}
+.metrics strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.5px;}
+.metrics span{font-size:.85rem;opacity:.85;}
+
+/* 文章 */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.article-card{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:0 16px 30px rgba(15,92,99,.15);}
+.article-card .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.article-card h3{font-size:1.02rem;margin:.45rem 0 .6rem;line-height:1.5;}
+.article-card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem;}
+.link-row{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;}
+.text-link{
+  background:none;border:none;padding:0;color:var(--primary);font-weight:700;font-size:.86rem;
+  border-bottom:1px dashed rgba(15,92,99,.5);
+}
+.text-link:hover{color:var(--accent);border-bottom-color:var(--accent);}
+.copy-toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.copy-toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .mark{color:var(--accent);transition:transform .25s;font-weight:900;}
+.faq-item.open .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* 联系 */
+.contact-box{
+  background:var(--card);border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow);
+  padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;
+}
+.contact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem;font-size:.94rem;}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-soft);}
+.contact-list b{color:var(--ink);font-weight:700;}
+@media (max-width:768px){.contact-box{grid-template-columns:1fr;padding:1.5rem;} .wrap{width:92vw;}}
+
+/* 页脚 */
+footer{background:var(--primary-dark);color:#cfe0e0;padding:2.4rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+.footer-grid a:hover{color:var(--accent-soft);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.4rem;}}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(15,92,99,.3);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>虎色传媒有限公司</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#services">业务服务</a></li>
+        <li><a href="#cases">精选案例</a></li>
+        <li><a href="#about">关于虎色</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">品牌整合营销 · 内容制作</span>
+      <h1>虎色传媒有限公司：让每一个品牌被<em>看见、记住、选择</em></h1>
+      <p>虎色传媒有限公司是一家立足本土、面向全国的品牌整合营销机构，聚焦策略策划、影像制作、社媒运营与广告投放四大核心能力，为消费品牌、文旅项目与成长型企业提供从创意到落地的全链路传播解决方案。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">预约品牌咨询</a>
+        <a class="btn btn-ghost" href="#cases">查看案例作品</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>180+</strong><span>服务品牌项目</span></div>
+        <div><strong>12 年</strong><span>团队行业积累</span></div>
+        <div><strong>4.2 亿</strong><span>累计曝光触达</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="虎色传媒有限公司团队在会议室内讨论品牌整合营销方案" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">SERVICES</span>
+      <h2>虎色传媒有限公司的核心业务</h2>
+      <p>围绕品牌从“0 到 1”与“1 到 100”的不同阶段，虎色传媒有限公司将策略、内容、媒介与数据打通，形成可复用、可度量、可持续的营销资产。</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon">◎</div>
+        <h3>品牌策略与定位策划</h3>
+        <p>通过竞品扫描、用户访谈与市场调研，梳理品牌价值主张、叙事体系与视觉语言，输出年度传播主线，让品牌表达保持长期一致性。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-like="0">👍 喜欢 <b>0</b></button>
+          <button class="save-btn" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">◈</div>
+        <h3>影像与短视频制作</h3>
+        <p>提供 TVC 广告片、品牌纪录片、产品短片与短视频矩阵拍摄，覆盖脚本分镜、场景搭建、达人出镜与后期调色剪辑全流程。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-like="0">👍 喜欢 <b>0</b></button>
+          <button class="save-btn" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">◍</div>
+        <h3>社媒内容与账号运营</h3>
+        <p>面向小红书、抖音、视频号与 B 站等平台，建立内容选题库与发布节奏，以稳定更新与数据复盘提升账号自然流量与转化效率。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-like="0">👍 喜欢 <b>0</b></button>
+          <button class="save-btn" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">◉</div>
+        <h3>媒介投放与效果复盘</h3>
+        <p>制定媒介组合策略，合理分配信息流、搜索、达人合作与线下场景资源，配合周度数据看板持续优化投放结构与获客成本。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-like="0">👍 喜欢 <b>0</b></button>
+          <button class="save-btn" data-save>收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="cases" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">CASES</span>
+      <h2>精选项目案例</h2>
+      <p>虎色传媒有限公司近年参与的品牌传播项目覆盖快消饮品、家居生活、文旅景区与科技消费等赛道，以下为部分公开案例。点击分类标签可筛选浏览。</p>
+    </div>
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">全部案例</button>
+      <button class="filter-btn" data-filter="food">快消饮品</button>
+      <button class="filter-btn" data-filter="home">家居生活</button>
+      <button class="filter-btn" data-filter="travel">文旅景区</button>
+      <button class="filter-btn" data-filter="tech">科技消费</button>
+    </div>
+    <div class="cases-grid" id="casesGrid">
+      <article class="case-card" data-cat="food">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司为茶饮品牌拍摄夏季新品广告片现场" loading="lazy"></div>
+        <div class="case-body">
+          <span class="cat">快消饮品</span>
+          <h3>夏季限定茶饮上市全案传播</h3>
+          <p>以“一口清凉”为创意核心，完成新品短片、达人种草与商圈快闪联动，上市首月话题播放突破 3200 万。</p>
+        </div>
+      </article>
+      <article class="case-card" data-cat="home">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司拍摄的家居品牌样板间场景化内容" loading="lazy"></div>
+        <div class="case-body">
+          <span class="cat">家居生活</span>
+          <h3>北欧风家居品牌年度内容框架</h3>
+          <p>构建四季主题内容栏目，以生活场景化图文与短视频沉淀品牌资产，官方账号粉丝年增长 146%。</p>
+        </div>
+      </article>
+      <article class="case-card" data-cat="travel">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司为山水文旅项目拍摄目的地宣传片" loading="lazy"></div>
+        <div class="case-body">
+          <span class="cat">文旅景区</span>
+          <h3>山水文旅目的地形象片</h3>
+          <p>联合本地达人打造“微度假”路线内容，节假日客流量同比提升 38%，景区搜索指数明显上扬。</p>
+        </div>
+      </article>
+      <article class="case-card" data-cat="tech">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司为科技消费品牌制作的发布会视觉内容" loading="lazy"></div>
+        <div class="case-body">
+          <span class="cat">科技消费</span>
+          <h3>新锐智能硬件发布会视觉与传播</h3>
+          <p>从主视觉到发布会直播切片完成一体化输出，协助品牌在核心科技媒体形成集中声量覆盖。</p>
+        </div>
+      </article>
+      <article class="case-card" data-cat="food">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司策划的咖啡品牌门店体验营销活动" loading="lazy"></div>
+        <div class="case-body">
+          <span class="cat">快消饮品</span>
+          <h3>精品咖啡品牌城市快闪企划</h3>
+          <p>结合在地文化设计限定杯身与打卡场景，社交平台 UGC 笔记累计超过 1.1 万篇。</p>
+        </div>
+      </article>
+      <article class="case-card" data-cat="home">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司为家居品牌规划产品开箱短视频" loading="lazy"></div>
+        <div class="case-body">
+          <span class="cat">家居生活</span>
+          <h3>智能家居产品开箱短视频矩阵</h3>
+          <p>围绕家庭使用痛点设计测评脚本，配合搜索关键词布局，帮助客户降低线上获客成本。</p>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">该分类下暂无更多公开案例，欢迎联系虎色传媒有限公司获取更多项目资料。</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="tag-label">ABOUT US</span>
+        <h2>关于虎色传媒有限公司</h2>
+        <p>虎色传媒有限公司自成立以来，始终相信好的传播不是一次性的曝光，而是可以被反复使用、持续增值的品牌资产。我们组建了集策略研究、创意策划、影像制作、媒介执行与数据分析于一体的协作团队，坚持以商业目标为导向做内容。</p>
+        <p>在合作方式上，虎色传媒有限公司更倾向于“长期陪跑”而非“单次交付”：先帮客户厘清传播问题，再拆解为可执行的阶段任务，最后用数据验证效果并沉淀方法论。</p>
+        <ul class="about-list">
+          <li>策略、创意、执行、复盘四段闭环，减少磨合成本</li>
+          <li>自有摄影棚与制作资源，保证内容质量与交付周期</li>
+          <li>项目制周报机制，让预算投入与效果变化清晰可见</li>
+          <li>已服务消费、文旅、家居、科技等多行业客户</li>
+        </ul>
+      </div>
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="虎色传媒有限公司创意团队在工作区进行拍摄方案讨论" loading="lazy">
+      </div>
+    </div>
+    <div class="metrics" style="margin-top:2.6rem;">
+      <div><strong>180+</strong><span>合作品牌数量</span></div>
+      <div><strong>2600+</strong><span>累计制作内容条数</span></div>
+      <div><strong>38</strong><span>覆盖行业细分赛道</span></div>
+      <div><strong>96%</strong><span>客户年度续约意愿</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="insights" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">INSIGHTS</span>
+      <h2>行业观察与内容方法</h2>
+      <p>虎色传媒有限公司在长期项目实践中积累了关于品牌内容、短视频运营与整合传播的一些观察，与您分享，希望能为您的营销决策提供参考。</p>
+    </div>
+    <div class="article-grid">
+      <article class="article-card">
+        <span class="date">2026-11-18</span>
+        <h3>品牌内容为什么需要“系列化”而非“单点化”</h3>
+        <p>零散的内容爆点难以沉淀认知。把一次创意扩展成可延续的栏目，是当前品牌账号更稳妥的成长方式，也让制作资源得到复用。</p>
+        <div class="link-row">
+          <button class="text-link" data-copy="article1">复制文章链接</button>
+          <button class="like-btn" data-like="0">👍 <b>0</b></button>
+        </div>
+      </article>
+      <article class="article-card">
+        <span class="date">2026-09-05</span>
+        <h3>短视频投放的“三层结构”：哪些钱值得花</h3>
+        <p>创作者内容、品牌自营内容与信息流投放各自承担不同角色，科目配置不清晰往往导致预算浪费，需要匹配不同阶段的目标。</p>
+        <div class="link-row">
+          <button class="text-link" data-copy="article2">复制文章链接</button>
+          <button class="like-btn" data-like="0">👍 <b>0</b></button>
+        </div>
+      </article>
+      <article class="article-card">
+        <span class="date">2026-06-22</span>
+        <h3>线下场景与线上内容如何互相导流</h3>
+        <p>文旅与零售类项目中，到店体验与内容传播的联动效率，往往取决于用户是否有“值得记录”的触点，这需要在企划阶段就埋好设计。</p>
+        <div class="link-row">
+          <button class="text-link" data-copy="article3">复制文章链接</button>
+          <button class="like-btn" data-like="0">👍 <b>0</b></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">FAQ</span>
+      <h2>常见问题解答</h2>
+      <p>以下是客户在咨询虎色传媒有限公司时较常提到的问题，如需更详细的项目对接，请通过页面底部的联系方式与我们取得联系。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">虎色传媒有限公司可以承接哪些类型的项目？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>我们承接品牌策略定位、年度内容策划、广告片与短视频拍摄、社媒账号代运营、活动视觉与发布会传播、媒介资源整合等全链路项目，也可按单模块承接。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">从签约到内容上线一般需要多长时间？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>单一短视频项目通常在 2 至 3 周内完成从脚本到成片；涉及调研与定位的品牌策略项目约为 4 至 6 周；年度全案合作会按季度拆解交付节点。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">合作费用如何构成？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>费用主要由策划服务费、内容制作费与媒介投放费用构成。我们会先根据品牌阶段与传播目标拆解预算结构，再提供分项报价，避免后期追加。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">如何评估传播效果？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>虎色传媒有限公司会与客户在项目启动前共同确认核心指标，例如内容完播率、互动量、话题阅读量、线索数量或到店转化，并在结项时提供数据复盘报告。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">CONTACT</span>
+      <h2>联系虎色传媒有限公司</h2>
+      <p>无论您正在筹备新品上市、品牌升级还是内容账号搭建，欢迎先与我们聊聊想法，我们会给出可执行的初步建议。</p>
+    </div>
+    <div class="contact-box">
+      <div>
+        <h3 style="margin:0 0 .4rem;">商务合作通道</h3>
+        <ul class="contact-list">
+          <li><span>📞</span><span><b>商务咨询：</b>400-0616-8820</span></li>
+          <li><span>✉️</span><span><b>合作邮箱：</b>hello@huse-media.example</span></li>
+          <li><span>📍</span><span><b>公司地址：</b>品牌创意园 A 座 8 层虎色传媒有限公司</span></li>
+          <li><span>🕘</span><span><b>工作时间：</b>周一至周五 09:30—18:30</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin:0 0 .4rem;">项目对接流程</h3>
+        <p style="color:var(--ink-soft);font-size:.94rem;margin:0 0 .8rem;">需求沟通 → 现状诊断 → 方案与报价 → 合作确认 → 内容执行 → 数据复盘，全程由专属项目经理跟进。</p>
+        <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>虎色传媒有限公司</h4>
+        <p style="font-size:.88rem;margin:0;line-height:1.9;">专注品牌整合营销与内容制作，以策略驱动创意，以数据验证效果，陪伴品牌长期成长。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#services">业务服务</a></li>
+          <li><a href="#cases">精选案例</a></li>
+          <li><a href="#about">关于虎色</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>电话：400-0616-8820</li>
+          <li>邮箱：hello@huse-media.example</li>
+          <li>地址：品牌创意园 A 座 8 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虎色传媒有限公司 版权所有</span>
+      <span>品牌整合营销 · 广告制作 · 短视频内容策划</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="copy-toast" id="toast">已复制</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"虎色传媒有限公司",
+  "alternateName":"虎色传媒",
+  "description":"虎色传媒有限公司专注品牌整合营销、广告片与短视频内容制作、社媒运营与媒介投放服务。",
+  "url":"https://www.huse-media.example/",
+  "telephone":"400-0616-8820",
+  "email":"hello@huse-media.example",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"品牌创意园 A 座 8 层",
+    "addressCountry":"CN"
+  },
+  "knowsAbout":["品牌整合营销","广告制作","短视频拍摄","内容营销","社交媒体运营"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 案例筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var cases = document.querySelectorAll('#casesGrid .case-card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.filter-btn');
+    if(!btn) return;
+    filterBar.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    var shown = 0;
+    cases.forEach(function(card){
+      var match = (f === 'all' || card.getAttribute('data-cat') === f);
+      card.classList.toggle('hidden', !match);
+      if(match) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-like') || '0', 10);
+    var num = btn.querySelector('b');
+    num.textContent = base;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 复制链接 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#' + btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('文章链接已复制'); });
+      } else {
+        showToast('文章链接已复制');
+      }
+    });
+  });
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  if(copyLinkBtn){
+    copyLinkBtn.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){ showToast('本页链接已复制'); });
+      } else {
+        showToast('本页链接已复制');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
